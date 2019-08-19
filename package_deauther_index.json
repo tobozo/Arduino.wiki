@@ -13,12 +13,12 @@
             "online": "https://github.com/spacehuhn/esp8266_deauther"
           },
           "url": "https://github.com/tobozo/Arduino/archive/deauther.zip",
-          "checksum": "SHA-256:5c0522ecd87c9a74cadb438327ec6a325ea78c999aa41f877b5c1900568e4a1b",
+          "checksum": "SHA-256:ed864f1851b970adad6effb9919b9224e5a5e0524c53840198cffc39ec6f9fd8",
           "name": "arduino-esp8266-deauther (modified for ARM Linux support)",
           "version": "2.0.0-deauther",
           "architecture": "esp8266",
           "archiveFileName": "esp8266-2.0.0-deauther.zip",
-          "size": "6545983",
+          "size": "6545984",
           "toolsDependencies": [
             {
               "packager": "esp8266",
