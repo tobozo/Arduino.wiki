@@ -1,8 +1,12 @@
+# <ins>/!\
+# This repository is now hosted at [https://github.com/spacehuhntech/arduino](https://github.com/spacehuhntech/arduino)
+# <ins>/!\
 
-See https://github.com/spacehuhn/esp8266_deauther/wiki
+Please update your additional boards URL in your Arduino settings.
 
-Pick either one of those, not both!
+[package_spacehuhn_index.json](https://raw.githubusercontent.com/SpacehuhnTech/arduino/main/package_spacehuhn_index.json)
 
-[package_deauther_index.json](https://raw.githubusercontent.com/wiki/tobozo/Arduino/package_deauther_index.json)
+![](https://raw.githubusercontent.com/SpacehuhnTech/arduino/main/img/addurl.png)
 
-[package_deauther_index.json for ARM](https://raw.githubusercontent.com/wiki/tobozo/Arduino/arm/package_deauther_index.json)
+
+https://github.com/spacehuhn/esp8266_deauther/wiki
