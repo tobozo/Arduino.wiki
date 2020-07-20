@@ -16,8 +16,8 @@
                     "category": "deauther",
                     "url": "https://github.com/spacehuhntech/arduino/releases/download/deauther-esp8266-2.7.2/deauther-esp8266-arduino-core-2.7.2.zip",
                     "archiveFileName": "deauther-esp8266-arduino-core-2.7.2.zip",
-                    "checksum": "SHA-256:5d564a4008a4c12121e4f73609b10df27e17a43fef7d8be2c8a4fa9341e2a82a",
-                    "size": 169491898,
+                    "checksum": "SHA-256:23d7591d9ad613167cd15c1b482964ff8ecb95cebb805bd13328e1c08725af3c",
+                    "size": 169641498,
                     "help": {
                         "online": "https://github.com/spacehuhntech/esp8266_deauther"
                     },
